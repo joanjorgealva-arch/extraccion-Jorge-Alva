@@ -81,3 +81,6 @@ ujson==6.1.0
 urllib3==2.8.0
 wcwidth==0.9.5
 yarl==1.25.1
+# Para scripts/informe_word.py
+lxml==6.2.1
+python-docx==1.2.0
