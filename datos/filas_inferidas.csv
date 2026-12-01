@@ -1,0 +1,5 @@
+archivo,mes,pdf,pagina,cuadro_n,etiqueta,valores,motivo
+cuadro_conflictos_por_region.csv,2026-04,reporte-266-2026-04-escaneado.pdf,1,3,Callao,0|0.0%|0|0,"Inferida: el reporte no trae la fila Callao. Se agrega con 0 porque Callao tuvo 0 casos en los 6 meses anteriores y el TOTAL de este mes ya cuadra sin Callao."
+cuadro_conflictos_por_region.csv,2026-05,reporte-267-2026-05-escaneado.pdf,1,3,Callao,0|0.0%|0|0,"Inferida: el reporte no trae la fila Callao. Se agrega con 0 porque Callao tuvo 0 casos en los 6 meses anteriores y el TOTAL de este mes ya cuadra sin Callao."
+cuadro_conflictos_por_region.csv,2026-06,reporte-268-2026-06-escaneado.pdf,1,3,Callao,0|0.0%|0|0,"Inferida: el reporte no trae la fila Callao. Se agrega con 0 porque Callao tuvo 0 casos en los 6 meses anteriores y el TOTAL de este mes ya cuadra sin Callao."
+cuadro_conflictos_por_region.csv,2026-07,reporte-269-2026-07-escaneado.pdf,1,3,Callao,0|0.0%|0|0,"Inferida: el reporte no trae la fila Callao. Se agrega con 0 porque Callao tuvo 0 casos en los 6 meses anteriores y el TOTAL de este mes ya cuadra sin Callao."

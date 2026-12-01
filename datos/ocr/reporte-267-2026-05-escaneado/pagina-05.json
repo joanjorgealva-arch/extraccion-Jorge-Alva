@@ -1,0 +1,1538 @@
+{
+ "pdf": "reporte-267-2026-05-escaneado.pdf",
+ "pagina": 5,
+ "ancho": 1191,
+ "alto": 1684,
+ "fragmentos": [
+  {
+   "texto": "Reporte Mensual de Conflictos Sociales N.° 267 - MAYO 2026",
+   "confianza": 0.9854,
+   "caja": [
+    631,
+    70,
+    1074,
+    96
+   ]
+  },
+  {
+   "texto": "N°",
+   "confianza": 0.856,
+   "caja": [
+    122,
+    133,
+    148,
+    153
+   ]
+  },
+  {
+   "texto": "Fecha",
+   "confianza": 0.9999,
+   "caja": [
+    206,
+    132,
+    257,
+    155
+   ]
+  },
+  {
+   "texto": "Medida",
+   "confianza": 0.9997,
+   "caja": [
+    336,
+    131,
+    394,
+    153
+   ]
+  },
+  {
+   "texto": "Actores",
+   "confianza": 0.9997,
+   "caja": [
+    504,
+    130,
+    568,
+    155
+   ]
+  },
+  {
+   "texto": "Lugar",
+   "confianza": 0.9993,
+   "caja": [
+    678,
+    130,
+    730,
+    156
+   ]
+  },
+  {
+   "texto": "Demanda",
+   "confianza": 0.9999,
+   "caja": [
+    900,
+    130,
+    975,
+    151
+   ]
+  },
+  {
+   "texto": "Plantones",
+   "confianza": 0.9996,
+   "caja": [
+    320,
+    150,
+    411,
+    177
+   ]
+  },
+  {
+   "texto": "Huancayo,",
+   "confianza": 0.9898,
+   "caja": [
+    657,
+    159,
+    753,
+    187
+   ]
+  },
+  {
+   "texto": "Rechazan la candidatura presidencial",
+   "confianza": 0.9912,
+   "caja": [
+    782,
+    160,
+    1091,
+    184
+   ]
+  },
+  {
+   "texto": "187",
+   "confianza": 1.0,
+   "caja": [
+    115,
+    173,
+    155,
+    201
+   ]
+  },
+  {
+   "texto": "30/5/2026",
+   "confianza": 1.0,
+   "caja": [
+    188,
+    173,
+    277,
+    198
+   ]
+  },
+  {
+   "texto": "(concentracion",
+   "confianza": 0.9989,
+   "caja": [
+    303,
+    171,
+    429,
+    200
+   ]
+  },
+  {
+   "texto": "Vecinos de Huancayo",
+   "confianza": 0.9874,
+   "caja": [
+    442,
+    170,
+    627,
+    200
+   ]
+  },
+  {
+   "texto": "Huancayo",
+   "confianza": 0.9978,
+   "caja": [
+    659,
+    179,
+    752,
+    211
+   ]
+  },
+  {
+   "texto": "de Fuerza Popular",
+   "confianza": 0.9963,
+   "caja": [
+    782,
+    182,
+    938,
+    206
+   ]
+  },
+  {
+   "texto": "es o mítines)",
+   "confianza": 0.9637,
+   "caja": [
+    310,
+    195,
+    421,
+    218
+   ]
+  },
+  {
+   "texto": "Cercado de",
+   "confianza": 0.9988,
+   "caja": [
+    655,
+    212,
+    756,
+    237
+   ]
+  },
+  {
+   "texto": "Rechazan la candidatura presidencial",
+   "confianza": 0.9834,
+   "caja": [
+    782,
+    213,
+    1092,
+    237
+   ]
+  },
+  {
+   "texto": "188",
+   "confianza": 1.0,
+   "caja": [
+    115,
+    225,
+    156,
+    252
+   ]
+  },
+  {
+   "texto": "30/5/2026",
+   "confianza": 1.0,
+   "caja": [
+    188,
+    225,
+    278,
+    250
+   ]
+  },
+  {
+   "texto": "Marcha",
+   "confianza": 0.9998,
+   "caja": [
+    331,
+    225,
+    400,
+    250
+   ]
+  },
+  {
+   "texto": "Vecinos de Lima",
+   "confianza": 0.9998,
+   "caja": [
+    445,
+    225,
+    585,
+    249
+   ]
+  },
+  {
+   "texto": "Lima",
+   "confianza": 0.9998,
+   "caja": [
+    678,
+    232,
+    733,
+    261
+   ]
+  },
+  {
+   "texto": "de Fuerza Popular",
+   "confianza": 0.9997,
+   "caja": [
+    783,
+    234,
+    939,
+    258
+   ]
+  },
+  {
+   "texto": "Plantones",
+   "confianza": 0.9998,
+   "caja": [
+    320,
+    255,
+    412,
+    281
+   ]
+  },
+  {
+   "texto": "Trujllo, Trujillo",
+   "confianza": 0.969,
+   "caja": [
+    643,
+    274,
+    765,
+    302
+   ]
+  },
+  {
+   "texto": "Rechazan la candidatura presidencial",
+   "confianza": 0.9997,
+   "caja": [
+    784,
+    265,
+    1091,
+    289
+   ]
+  },
+  {
+   "texto": "189",
+   "confianza": 1.0,
+   "caja": [
+    116,
+    276,
+    157,
+    304
+   ]
+  },
+  {
+   "texto": "30/5/2026",
+   "confianza": 1.0,
+   "caja": [
+    188,
+    278,
+    278,
+    303
+   ]
+  },
+  {
+   "texto": "(concentracion",
+   "confianza": 0.9997,
+   "caja": [
+    303,
+    276,
+    430,
+    303
+   ]
+  },
+  {
+   "texto": "Vecinos de Trujillo",
+   "confianza": 0.9812,
+   "caja": [
+    442,
+    276,
+    599,
+    303
+   ]
+  },
+  {
+   "texto": "de Fuerza Popular",
+   "confianza": 0.9996,
+   "caja": [
+    783,
+    287,
+    940,
+    311
+   ]
+  },
+  {
+   "texto": "es o mitines)",
+   "confianza": 0.9338,
+   "caja": [
+    309,
+    299,
+    423,
+    323
+   ]
+  },
+  {
+   "texto": "Plantones",
+   "confianza": 0.9999,
+   "caja": [
+    321,
+    320,
+    413,
+    344
+   ]
+  },
+  {
+   "texto": "Rechazan la candidatura presidencial",
+   "confianza": 0.9996,
+   "caja": [
+    785,
+    328,
+    1092,
+    351
+   ]
+  },
+  {
+   "texto": "190",
+   "confianza": 1.0,
+   "caja": [
+    115,
+    341,
+    157,
+    367
+   ]
+  },
+  {
+   "texto": "30/5/2026",
+   "confianza": 1.0,
+   "caja": [
+    188,
+    341,
+    278,
+    365
+   ]
+  },
+  {
+   "texto": "(concentracion",
+   "confianza": 0.9996,
+   "caja": [
+    304,
+    341,
+    432,
+    367
+   ]
+  },
+  {
+   "texto": "Vecinos de Cusco",
+   "confianza": 0.9781,
+   "caja": [
+    444,
+    341,
+    598,
+    364
+   ]
+  },
+  {
+   "texto": "Cusco, Cusco",
+   "confianza": 0.9989,
+   "caja": [
+    647,
+    340,
+    765,
+    364
+   ]
+  },
+  {
+   "texto": "de Fuerza Popular",
+   "confianza": 0.9725,
+   "caja": [
+    782,
+    348,
+    940,
+    375
+   ]
+  },
+  {
+   "texto": "es o mítines)",
+   "confianza": 0.989,
+   "caja": [
+    309,
+    361,
+    422,
+    385
+   ]
+  },
+  {
+   "texto": "Plantones",
+   "confianza": 0.9997,
+   "caja": [
+    320,
+    383,
+    413,
+    407
+   ]
+  },
+  {
+   "texto": "Arequipa,",
+   "confianza": 0.998,
+   "caja": [
+    662,
+    388,
+    750,
+    419
+   ]
+  },
+  {
+   "texto": "Rechazan la candidatura presidencial",
+   "confianza": 0.9997,
+   "caja": [
+    785,
+    390,
+    1092,
+    414
+   ]
+  },
+  {
+   "texto": "191",
+   "confianza": 1.0,
+   "caja": [
+    115,
+    403,
+    157,
+    430
+   ]
+  },
+  {
+   "texto": "30/5/2026",
+   "confianza": 1.0,
+   "caja": [
+    188,
+    403,
+    279,
+    427
+   ]
+  },
+  {
+   "texto": "(concentracion",
+   "confianza": 0.9962,
+   "caja": [
+    305,
+    404,
+    432,
+    428
+   ]
+  },
+  {
+   "texto": "Vecinos de Arequipa",
+   "confianza": 0.977,
+   "caja": [
+    444,
+    401,
+    618,
+    428
+   ]
+  },
+  {
+   "texto": "Arequipa",
+   "confianza": 0.9993,
+   "caja": [
+    665,
+    411,
+    748,
+    440
+   ]
+  },
+  {
+   "texto": "de Fuerza Popular",
+   "confianza": 0.9799,
+   "caja": [
+    782,
+    411,
+    941,
+    438
+   ]
+  },
+  {
+   "texto": "es o mítines)",
+   "confianza": 0.9897,
+   "caja": [
+    309,
+    426,
+    422,
+    447
+   ]
+  },
+  {
+   "texto": "Expresan",
+   "confianza": 0.9998,
+   "caja": [
+    784,
+    444,
+    880,
+    469
+   ]
+  },
+  {
+   "texto": "rechazo",
+   "confianza": 0.9999,
+   "caja": [
+    878,
+    445,
+    958,
+    466
+   ]
+  },
+  {
+   "texto": "frente",
+   "confianza": 1.0,
+   "caja": [
+    965,
+    443,
+    1026,
+    467
+   ]
+  },
+  {
+   "texto": "a la",
+   "confianza": 0.9006,
+   "caja": [
+    1018,
+    442,
+    1096,
+    470
+   ]
+  },
+  {
+   "texto": "192",
+   "confianza": 1.0,
+   "caja": [
+    116,
+    465,
+    158,
+    491
+   ]
+  },
+  {
+   "texto": "31/5/2026",
+   "confianza": 1.0,
+   "caja": [
+    189,
+    466,
+    278,
+    491
+   ]
+  },
+  {
+   "texto": "Marcha",
+   "confianza": 0.9999,
+   "caja": [
+    332,
+    465,
+    402,
+    491
+   ]
+  },
+  {
+   "texto": "Vecinos de Cusco",
+   "confianza": 0.9997,
+   "caja": [
+    446,
+    466,
+    598,
+    490
+   ]
+  },
+  {
+   "texto": "Cusco, Cusco",
+   "confianza": 0.9992,
+   "caja": [
+    646,
+    464,
+    768,
+    491
+   ]
+  },
+  {
+   "texto": "posibilidad",
+   "confianza": 0.998,
+   "caja": [
+    781,
+    461,
+    878,
+    490
+   ]
+  },
+  {
+   "texto": "de",
+   "confianza": 1.0,
+   "caja": [
+    901,
+    465,
+    933,
+    489
+   ]
+  },
+  {
+   "texto": "un",
+   "confianza": 0.9999,
+   "caja": [
+    961,
+    467,
+    990,
+    488
+   ]
+  },
+  {
+   "texto": "gobierno",
+   "confianza": 0.9998,
+   "caja": [
+    1014,
+    465,
+    1094,
+    490
+   ]
+  },
+  {
+   "texto": "antidemocrático",
+   "confianza": 0.9993,
+   "caja": [
+    782,
+    484,
+    921,
+    510
+   ]
+  },
+  {
+   "texto": "9.2 HECHOS DE VIOLENCIA CONTRA LA VIDA Y LA INTEGRIDAD PERSONAL",
+   "confianza": 0.9843,
+   "caja": [
+    114,
+    583,
+    914,
+    610
+   ]
+  },
+  {
+   "texto": "Durante el mes no se registraron personas heridas y personas fallecidas.",
+   "confianza": 0.991,
+   "caja": [
+    155,
+    632,
+    834,
+    661
+   ]
+  },
+  {
+   "texto": "Cuadro N° 21:",
+   "confianza": 0.9955,
+   "caja": [
+    530,
+    709,
+    662,
+    736
+   ]
+  },
+  {
+   "texto": "PERÚ: MUERTOS Y/O HERIDOS EN CONFLICTOS SOCIALES, MAYO 2026",
+   "confianza": 0.9958,
+   "caja": [
+    273,
+    734,
+    916,
+    762
+   ]
+  },
+  {
+   "texto": "(Número de muertos y heridos)",
+   "confianza": 0.9737,
+   "caja": [
+    449,
+    763,
+    739,
+    788
+   ]
+  },
+  {
+   "texto": "Muertos",
+   "confianza": 0.9996,
+   "caja": [
+    622,
+    793,
+    708,
+    821
+   ]
+  },
+  {
+   "texto": "Heridos",
+   "confianza": 0.9998,
+   "caja": [
+    922,
+    791,
+    1004,
+    822
+   ]
+  },
+  {
+   "texto": "Lugar - Caso",
+   "confianza": 0.9387,
+   "caja": [
+    235,
+    823,
+    360,
+    854
+   ]
+  },
+  {
+   "texto": "PNP/",
+   "confianza": 0.9998,
+   "caja": [
+    738,
+    829,
+    795,
+    856
+   ]
+  },
+  {
+   "texto": "PNP/",
+   "confianza": 0.9998,
+   "caja": [
+    1031,
+    828,
+    1087,
+    855
+   ]
+  },
+  {
+   "texto": "Total",
+   "confianza": 0.9998,
+   "caja": [
+    540,
+    844,
+    595,
+    870
+   ]
+  },
+  {
+   "texto": "Civiles",
+   "confianza": 0.9997,
+   "caja": [
+    634,
+    841,
+    701,
+    870
+   ]
+  },
+  {
+   "texto": "Total",
+   "confianza": 0.9997,
+   "caja": [
+    833,
+    842,
+    891,
+    868
+   ]
+  },
+  {
+   "texto": "Civiles",
+   "confianza": 0.9998,
+   "caja": [
+    926,
+    842,
+    991,
+    868
+   ]
+  },
+  {
+   "texto": "FFAA",
+   "confianza": 0.9995,
+   "caja": [
+    736,
+    854,
+    795,
+    883
+   ]
+  },
+  {
+   "texto": "FFAA",
+   "confianza": 0.9994,
+   "caja": [
+    1030,
+    853,
+    1088,
+    882
+   ]
+  },
+  {
+   "texto": "TOTAL",
+   "confianza": 0.9998,
+   "caja": [
+    84,
+    886,
+    155,
+    912
+   ]
+  },
+  {
+   "texto": "-",
+   "confianza": 0.966,
+   "caja": [
+    663,
+    893,
+    673,
+    902
+   ]
+  },
+  {
+   "texto": "-",
+   "confianza": 0.9497,
+   "caja": [
+    759,
+    890,
+    774,
+    905
+   ]
+  },
+  {
+   "texto": "-",
+   "confianza": 0.9944,
+   "caja": [
+    857,
+    893,
+    866,
+    903
+   ]
+  },
+  {
+   "texto": "-",
+   "confianza": 0.9799,
+   "caja": [
+    1051,
+    887,
+    1069,
+    907
+   ]
+  },
+  {
+   "texto": "Fuente: Defensoría del Pueblo-ACSGO.",
+   "confianza": 0.9823,
+   "caja": [
+    88,
+    913,
+    347,
+    933
+   ]
+  },
+  {
+   "texto": "Cuadro N° 22:",
+   "confianza": 0.9828,
+   "caja": [
+    530,
+    964,
+    662,
+    991
+   ]
+  },
+  {
+   "texto": "PERÚ: HERIDOS EN CONFLICTOS SOCIALES, MAYO 2025-26",
+   "confianza": 0.992,
+   "caja": [
+    328,
+    989,
+    863,
+    1018
+   ]
+  },
+  {
+   "texto": "(Número de casos)",
+   "confianza": 0.9987,
+   "caja": [
+    507,
+    1017,
+    685,
+    1047
+   ]
+  },
+  {
+   "texto": "2025",
+   "confianza": 0.9999,
+   "caja": [
+    407,
+    1052,
+    464,
+    1082
+   ]
+  },
+  {
+   "texto": "2026",
+   "confianza": 0.9999,
+   "caja": [
+    817,
+    1052,
+    871,
+    1078
+   ]
+  },
+  {
+   "texto": "May",
+   "confianza": 0.9999,
+   "caja": [
+    191,
+    1083,
+    245,
+    1114
+   ]
+  },
+  {
+   "texto": "Jun",
+   "confianza": 0.9999,
+   "caja": [
+    259,
+    1084,
+    302,
+    1111
+   ]
+  },
+  {
+   "texto": "Jul",
+   "confianza": 0.9997,
+   "caja": [
+    326,
+    1084,
+    360,
+    1110
+   ]
+  },
+  {
+   "texto": "Ago",
+   "confianza": 0.999,
+   "caja": [
+    380,
+    1083,
+    430,
+    1115
+   ]
+  },
+  {
+   "texto": "Set",
+   "confianza": 1.0,
+   "caja": [
+    448,
+    1083,
+    489,
+    1111
+   ]
+  },
+  {
+   "texto": "Oct",
+   "confianza": 0.9983,
+   "caja": [
+    509,
+    1083,
+    552,
+    1110
+   ]
+  },
+  {
+   "texto": "Nov",
+   "confianza": 0.9999,
+   "caja": [
+    568,
+    1083,
+    618,
+    1109
+   ]
+  },
+  {
+   "texto": "Dic",
+   "confianza": 0.9995,
+   "caja": [
+    635,
+    1082,
+    675,
+    1110
+   ]
+  },
+  {
+   "texto": "Ene",
+   "confianza": 0.9998,
+   "caja": [
+    693,
+    1082,
+    738,
+    1110
+   ]
+  },
+  {
+   "texto": "Feb",
+   "confianza": 0.9999,
+   "caja": [
+    756,
+    1082,
+    800,
+    1109
+   ]
+  },
+  {
+   "texto": "Mar",
+   "confianza": 0.9332,
+   "caja": [
+    816,
+    1082,
+    865,
+    1109
+   ]
+  },
+  {
+   "texto": "Abr",
+   "confianza": 0.9999,
+   "caja": [
+    880,
+    1081,
+    925,
+    1108
+   ]
+  },
+  {
+   "texto": "May",
+   "confianza": 0.9998,
+   "caja": [
+    941,
+    1079,
+    997,
+    1112
+   ]
+  },
+  {
+   "texto": "14",
+   "confianza": 0.9999,
+   "caja": [
+    264,
+    1112,
+    301,
+    1142
+   ]
+  },
+  {
+   "texto": "23",
+   "confianza": 0.9998,
+   "caja": [
+    325,
+    1110,
+    361,
+    1142
+   ]
+  },
+  {
+   "texto": "3",
+   "confianza": 0.9998,
+   "caja": [
+    392,
+    1111,
+    419,
+    1141
+   ]
+  },
+  {
+   "texto": "131",
+   "confianza": 0.9999,
+   "caja": [
+    507,
+    1109,
+    553,
+    1141
+   ]
+  },
+  {
+   "texto": "-",
+   "confianza": 0.9965,
+   "caja": [
+    464,
+    1119,
+    477,
+    1134
+   ]
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9999,
+   "caja": [
+    578,
+    1111,
+    605,
+    1140
+   ]
+  },
+  {
+   "texto": "-",
+   "confianza": 0.9817,
+   "caja": [
+    646,
+    1119,
+    661,
+    1134
+   ]
+  },
+  {
+   "texto": ",",
+   "confianza": 0.497,
+   "caja": [
+    708,
+    1116,
+    728,
+    1135
+   ]
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9994,
+   "caja": [
+    764,
+    1106,
+    799,
+    1143
+   ]
+  },
+  {
+   "texto": "-",
+   "confianza": 0.9675,
+   "caja": [
+    834,
+    1116,
+    852,
+    1134
+   ]
+  },
+  {
+   "texto": "4",
+   "confianza": 1.0,
+   "caja": [
+    890,
+    1110,
+    917,
+    1138
+   ]
+  },
+  {
+   "texto": "-",
+   "confianza": 0.9922,
+   "caja": [
+    214,
+    1121,
+    228,
+    1136
+   ]
+  },
+  {
+   "texto": "Fuente: Defensoría del Pueblo - ACsGO.",
+   "confianza": 0.9788,
+   "caja": [
+    191,
+    1147,
+    460,
+    1169
+   ]
+  },
+  {
+   "texto": "Cuadro N° 23:",
+   "confianza": 0.9898,
+   "caja": [
+    531,
+    1224,
+    661,
+    1248
+   ]
+  },
+  {
+   "texto": "PERÚ: MUERTOS EN CONFLICTOS SOCIALES, MAYO 2025-26",
+   "confianza": 0.9869,
+   "caja": [
+    323,
+    1249,
+    869,
+    1278
+   ]
+  },
+  {
+   "texto": "(Número de casos)",
+   "confianza": 0.9996,
+   "caja": [
+    509,
+    1278,
+    686,
+    1305
+   ]
+  },
+  {
+   "texto": "2025",
+   "confianza": 1.0,
+   "caja": [
+    408,
+    1309,
+    462,
+    1335
+   ]
+  },
+  {
+   "texto": "2026",
+   "confianza": 0.9999,
+   "caja": [
+    823,
+    1307,
+    877,
+    1333
+   ]
+  },
+  {
+   "texto": "May",
+   "confianza": 0.9999,
+   "caja": [
+    188,
+    1339,
+    240,
+    1369
+   ]
+  },
+  {
+   "texto": "Jun",
+   "confianza": 0.9998,
+   "caja": [
+    257,
+    1340,
+    298,
+    1368
+   ]
+  },
+  {
+   "texto": "Jul",
+   "confianza": 0.9995,
+   "caja": [
+    323,
+    1338,
+    360,
+    1368
+   ]
+  },
+  {
+   "texto": "Ago",
+   "confianza": 0.9988,
+   "caja": [
+    380,
+    1339,
+    429,
+    1371
+   ]
+  },
+  {
+   "texto": "Set",
+   "confianza": 0.9999,
+   "caja": [
+    447,
+    1338,
+    489,
+    1367
+   ]
+  },
+  {
+   "texto": "Oct",
+   "confianza": 0.9972,
+   "caja": [
+    510,
+    1338,
+    554,
+    1366
+   ]
+  },
+  {
+   "texto": "Nov",
+   "confianza": 0.9999,
+   "caja": [
+    570,
+    1338,
+    619,
+    1365
+   ]
+  },
+  {
+   "texto": "Dic",
+   "confianza": 0.9996,
+   "caja": [
+    638,
+    1337,
+    679,
+    1365
+   ]
+  },
+  {
+   "texto": "Ene",
+   "confianza": 0.9998,
+   "caja": [
+    699,
+    1338,
+    744,
+    1365
+   ]
+  },
+  {
+   "texto": "Feb",
+   "confianza": 0.9999,
+   "caja": [
+    763,
+    1337,
+    806,
+    1365
+   ]
+  },
+  {
+   "texto": "Mar",
+   "confianza": 0.9999,
+   "caja": [
+    821,
+    1336,
+    874,
+    1366
+   ]
+  },
+  {
+   "texto": "Abr",
+   "confianza": 0.9998,
+   "caja": [
+    889,
+    1336,
+    932,
+    1364
+   ]
+  },
+  {
+   "texto": "May",
+   "confianza": 0.9998,
+   "caja": [
+    947,
+    1334,
+    1005,
+    1368
+   ]
+  },
+  {
+   "texto": "-",
+   "confianza": 0.9887,
+   "caja": [
+    208,
+    1374,
+    225,
+    1393
+   ]
+  },
+  {
+   "texto": "-",
+   "confianza": 0.9979,
+   "caja": [
+    271,
+    1373,
+    289,
+    1393
+   ]
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9995,
+   "caja": [
+    329,
+    1367,
+    354,
+    1396
+   ]
+  },
+  {
+   "texto": "-",
+   "confianza": 0.9652,
+   "caja": [
+    398,
+    1374,
+    416,
+    1392
+   ]
+  },
+  {
+   "texto": "-",
+   "confianza": 0.9984,
+   "caja": [
+    462,
+    1373,
+    478,
+    1393
+   ]
+  },
+  {
+   "texto": "2",
+   "confianza": 0.9993,
+   "caja": [
+    518,
+    1366,
+    547,
+    1395
+   ]
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9996,
+   "caja": [
+    580,
+    1367,
+    609,
+    1395
+   ]
+  },
+  {
+   "texto": "-",
+   "confianza": 0.8321,
+   "caja": [
+    652,
+    1372,
+    671,
+    1390
+   ]
+  },
+  {
+   "texto": "-",
+   "confianza": 0.9872,
+   "caja": [
+    717,
+    1373,
+    731,
+    1388
+   ]
+  },
+  {
+   "texto": "-",
+   "confianza": 0.9736,
+   "caja": [
+    781,
+    1373,
+    795,
+    1388
+   ]
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9996,
+   "caja": [
+    838,
+    1365,
+    863,
+    1394
+   ]
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9986,
+   "caja": [
+    897,
+    1365,
+    924,
+    1394
+   ]
+  },
+  {
+   "texto": "Fuente: Defensoría del Pueblo - ACSGO.",
+   "confianza": 0.9691,
+   "caja": [
+    185,
+    1402,
+    456,
+    1425
+   ]
+  },
+  {
+   "texto": "9.3 ACTUACIONES DEFENSORIALES",
+   "confianza": 0.9989,
+   "caja": [
+    118,
+    1461,
+    507,
+    1484
+   ]
+  },
+  {
+   "texto": "ADJUNTÍA PARA LA PREVENCIÓN DE CONFLICTOS SOCIALES Y LA GOBERNABILIDAD - DEFENSORÍA DEL PUEBLO 96",
+   "confianza": 0.8073,
+   "caja": [
+    135,
+    1580,
+    1093,
+    1612
+   ]
+  }
+ ]
+}

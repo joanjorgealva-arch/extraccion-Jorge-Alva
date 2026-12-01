@@ -1,0 +1,548 @@
+{
+ "pdf": "reporte-259-2025-09-escaneado.pdf",
+ "pagina": 4,
+ "ancho": 1191,
+ "alto": 1684,
+ "fragmentos": [
+  {
+   "texto": "Reporte Mensual de Conflictos Sociales N.° 259 - Setiembre 2025",
+   "confianza": 0.977,
+   "caja": [
+    614,
+    79,
+    1080,
+    107
+   ]
+  },
+  {
+   "texto": "5.2 CONFLICTOS SOCIOAMBIENTALES",
+   "confianza": 0.9967,
+   "caja": [
+    127,
+    138,
+    536,
+    167
+   ]
+  },
+  {
+   "texto": "De los 98 conflictos socioambientales activos y latentes registrados durante este mes, el 61.2% (60",
+   "confianza": 0.9871,
+   "caja": [
+    166,
+    192,
+    1079,
+    227
+   ]
+  },
+  {
+   "texto": "casos) corresponde a conflictos relacionados a la actividad minera; le siguen los conflictos por",
+   "confianza": 0.9989,
+   "caja": [
+    166,
+    219,
+    1077,
+    251
+   ]
+  },
+  {
+   "texto": "actividades hidrocarburíferas con 25.5% (25 casos). A continuación, el cuadro de distribución de",
+   "confianza": 0.9845,
+   "caja": [
+    165,
+    243,
+    1077,
+    276
+   ]
+  },
+  {
+   "texto": "conflictos socioambientales de acuerdo a cada actividad:",
+   "confianza": 0.9834,
+   "caja": [
+    166,
+    269,
+    693,
+    298
+   ]
+  },
+  {
+   "texto": "Cuadro N.° 17:",
+   "confianza": 0.9786,
+   "caja": [
+    535,
+    351,
+    667,
+    371
+   ]
+  },
+  {
+   "texto": "PERÚ: CONFLICTOS SOCIOAMBIENTALES, SEGÚN ACTIVIDAD, SETIEMBRE 2025",
+   "confianza": 0.9921,
+   "caja": [
+    246,
+    369,
+    952,
+    402
+   ]
+  },
+  {
+   "texto": "(Número de casos)",
+   "confianza": 0.9992,
+   "caja": [
+    513,
+    399,
+    686,
+    426
+   ]
+  },
+  {
+   "texto": "Actividad",
+   "confianza": 0.9999,
+   "caja": [
+    440,
+    432,
+    527,
+    456
+   ]
+  },
+  {
+   "texto": "Conteo",
+   "confianza": 0.9997,
+   "caja": [
+    669,
+    433,
+    741,
+    461
+   ]
+  },
+  {
+   "texto": "%",
+   "confianza": 0.9994,
+   "caja": [
+    808,
+    434,
+    835,
+    461
+   ]
+  },
+  {
+   "texto": "TOTAL",
+   "confianza": 0.9998,
+   "caja": [
+    323,
+    459,
+    390,
+    484
+   ]
+  },
+  {
+   "texto": "98",
+   "confianza": 0.9999,
+   "caja": [
+    690,
+    463,
+    721,
+    488
+   ]
+  },
+  {
+   "texto": "100.0%",
+   "confianza": 0.9999,
+   "caja": [
+    787,
+    466,
+    856,
+    488
+   ]
+  },
+  {
+   "texto": "Minería",
+   "confianza": 0.9942,
+   "caja": [
+    325,
+    489,
+    399,
+    513
+   ]
+  },
+  {
+   "texto": "60",
+   "confianza": 1.0,
+   "caja": [
+    690,
+    493,
+    720,
+    518
+   ]
+  },
+  {
+   "texto": "61.2%",
+   "confianza": 0.9998,
+   "caja": [
+    791,
+    495,
+    851,
+    517
+   ]
+  },
+  {
+   "texto": "Hidrocarburos",
+   "confianza": 0.9998,
+   "caja": [
+    325,
+    518,
+    456,
+    545
+   ]
+  },
+  {
+   "texto": "25",
+   "confianza": 0.9998,
+   "caja": [
+    689,
+    523,
+    718,
+    549
+   ]
+  },
+  {
+   "texto": "25.5%",
+   "confianza": 0.9999,
+   "caja": [
+    790,
+    524,
+    850,
+    549
+   ]
+  },
+  {
+   "texto": "Residuos y saneamiento",
+   "confianza": 0.9986,
+   "caja": [
+    324,
+    548,
+    542,
+    578
+   ]
+  },
+  {
+   "texto": "7",
+   "confianza": 0.9999,
+   "caja": [
+    693,
+    554,
+    715,
+    577
+   ]
+  },
+  {
+   "texto": "7.1%",
+   "confianza": 0.9998,
+   "caja": [
+    792,
+    554,
+    845,
+    578
+   ]
+  },
+  {
+   "texto": "Otros",
+   "confianza": 0.9992,
+   "caja": [
+    322,
+    578,
+    382,
+    605
+   ]
+  },
+  {
+   "texto": "3",
+   "confianza": 1.0,
+   "caja": [
+    695,
+    582,
+    715,
+    608
+   ]
+  },
+  {
+   "texto": "3.1%",
+   "confianza": 0.9999,
+   "caja": [
+    795,
+    585,
+    845,
+    607
+   ]
+  },
+  {
+   "texto": "Energía",
+   "confianza": 0.9971,
+   "caja": [
+    321,
+    605,
+    397,
+    636
+   ]
+  },
+  {
+   "texto": "2",
+   "confianza": 0.9998,
+   "caja": [
+    695,
+    614,
+    714,
+    637
+   ]
+  },
+  {
+   "texto": "2.0%",
+   "confianza": 0.9999,
+   "caja": [
+    792,
+    610,
+    846,
+    639
+   ]
+  },
+  {
+   "texto": "Forestales",
+   "confianza": 0.9999,
+   "caja": [
+    323,
+    638,
+    419,
+    663
+   ]
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9998,
+   "caja": [
+    694,
+    644,
+    712,
+    666
+   ]
+  },
+  {
+   "texto": "1.0%",
+   "confianza": 0.9999,
+   "caja": [
+    796,
+    644,
+    844,
+    667
+   ]
+  },
+  {
+   "texto": "Agroindustrial",
+   "confianza": 0.9999,
+   "caja": [
+    322,
+    667,
+    454,
+    693
+   ]
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9667,
+   "caja": [
+    695,
+    673,
+    712,
+    695
+   ]
+  },
+  {
+   "texto": "0.0%",
+   "confianza": 0.9999,
+   "caja": [
+    795,
+    674,
+    844,
+    697
+   ]
+  },
+  {
+   "texto": "Fuente: Defensoría del Pueblo-ACsGO.",
+   "confianza": 0.9914,
+   "caja": [
+    321,
+    694,
+    580,
+    717
+   ]
+  },
+  {
+   "texto": "Gráfico N° 11",
+   "confianza": 0.9882,
+   "caja": [
+    542,
+    823,
+    658,
+    846
+   ]
+  },
+  {
+   "texto": "PERÚ: CONFLICTOS SOCIOAMBIENTALES POR ACTIVIDAD, SETIEMBRE 2025",
+   "confianza": 0.9961,
+   "caja": [
+    233,
+    845,
+    964,
+    878
+   ]
+  },
+  {
+   "texto": "(Distribución porcentual)",
+   "confianza": 0.9787,
+   "caja": [
+    490,
+    876,
+    708,
+    903
+   ]
+  },
+  {
+   "texto": "Hidrocarburos",
+   "confianza": 0.9997,
+   "caja": [
+    537,
+    949,
+    649,
+    973
+   ]
+  },
+  {
+   "texto": "25.5%",
+   "confianza": 1.0,
+   "caja": [
+    566,
+    970,
+    620,
+    995
+   ]
+  },
+  {
+   "texto": "Residuos y saneamiento",
+   "confianza": 0.9988,
+   "caja": [
+    801,
+    996,
+    986,
+    1020
+   ]
+  },
+  {
+   "texto": "7.1%",
+   "confianza": 0.9997,
+   "caja": [
+    872,
+    1019,
+    916,
+    1041
+   ]
+  },
+  {
+   "texto": "Otros",
+   "confianza": 0.9963,
+   "caja": [
+    862,
+    1070,
+    912,
+    1096
+   ]
+  },
+  {
+   "texto": "3.1%",
+   "confianza": 0.9998,
+   "caja": [
+    864,
+    1094,
+    908,
+    1116
+   ]
+  },
+  {
+   "texto": "Mineria",
+   "confianza": 0.9387,
+   "caja": [
+    432,
+    1154,
+    497,
+    1180
+   ]
+  },
+  {
+   "texto": "Energía",
+   "confianza": 0.9927,
+   "caja": [
+    811,
+    1149,
+    874,
+    1173
+   ]
+  },
+  {
+   "texto": "61.2%",
+   "confianza": 0.9593,
+   "caja": [
+    439,
+    1178,
+    491,
+    1199
+   ]
+  },
+  {
+   "texto": "2.0%",
+   "confianza": 0.9999,
+   "caja": [
+    820,
+    1171,
+    867,
+    1193
+   ]
+  },
+  {
+   "texto": "Forestales",
+   "confianza": 0.9751,
+   "caja": [
+    807,
+    1219,
+    887,
+    1242
+   ]
+  },
+  {
+   "texto": "1.0%",
+   "confianza": 1.0,
+   "caja": [
+    825,
+    1242,
+    869,
+    1265
+   ]
+  },
+  {
+   "texto": "Fuente: Defensoría del Pueblo-ACsGO.",
+   "confianza": 0.9847,
+   "caja": [
+    243,
+    1352,
+    500,
+    1376
+   ]
+  },
+  {
+   "texto": "ADJUNTIA PARA LA PREVENCIÓN DE CONFLICTOS SOCIALES Y LA GOBERNABILIDAD - DEFENSORÍA DEL PUEBLO 31",
+   "confianza": 0.8607,
+   "caja": [
+    129,
+    1568,
+    1077,
+    1612
+   ]
+  }
+ ]
+}

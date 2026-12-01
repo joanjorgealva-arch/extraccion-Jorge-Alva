@@ -1,0 +1,7 @@
+archivo,mes,pdf,pagina,fila,columna,valor_original,valor_corregido,origen_del_error,motivo
+cuadro_autoridad_por_tipo.csv,2026-06,reporte-268-2026-06-escaneado.pdf,2,Asuntos de gobierno local,organismo_constitucional_autonomo,O,0,OCR,"El OCR leyó la letra O; en la imagen del PDF es un 0 (la fila suma 14 con ese 0)."
+cuadro_conflictos_por_region.csv,2026-03,reporte-265-2026-03-escaneado.pdf,1,San Martin,region,San Martin,San Martín,OCR,El OCR omitió la tilde; en la imagen del PDF dice «San Martín».
+cuadro_conflictos_por_region.csv,2026-02,reporte-264-2026-02-escaneado.pdf,1,Multiregional,region,Multiregional,Multirregional,Reporte,El reporte escribe «Multiregional»; los otros 9 meses escriben «Multirregional». Se unifica el nombre.
+cuadro_muertos_heridos.csv,2026-07,reporte-269-2026-07-escaneado.pdf,5,TOTAL,heridos_total,-,7,Reporte,"La fila TOTAL dice «-», pero el único caso del mes (Jimbe-Contaminación, Áncash) tiene 7 heridos."
+cuadro_muertos_heridos.csv,2026-07,reporte-269-2026-07-escaneado.pdf,5,TOTAL,heridos_civiles,-,7,Reporte,"La fila TOTAL dice «-», pero el único caso del mes (Jimbe-Contaminación, Áncash) tiene 7 heridos civiles."
+cuadro_nuevos_por_mes.csv,2026-07,reporte-269-2026-07-escaneado.pdf,2,2026-05,casos,4,8,Reporte,"Para mayo de 2026 el reporte de julio dice 4; el propio reporte de mayo (267) y el de junio (268) dicen 8."

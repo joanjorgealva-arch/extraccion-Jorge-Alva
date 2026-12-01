@@ -1,0 +1,1638 @@
+{
+ "pdf": "reporte-268-2026-06-escaneado.pdf",
+ "pagina": 5,
+ "ancho": 1191,
+ "alto": 1684,
+ "fragmentos": [
+  {
+   "texto": "Reporte Mensual de Conflictos Sociales N.° 268 - JUNIO 2026",
+   "confianza": 0.9827,
+   "caja": [
+    628,
+    73,
+    1068,
+    101
+   ]
+  },
+  {
+   "texto": "N°",
+   "confianza": 0.6603,
+   "caja": [
+    123,
+    141,
+    147,
+    160
+   ]
+  },
+  {
+   "texto": "Fecha",
+   "confianza": 0.9999,
+   "caja": [
+    206,
+    139,
+    257,
+    161
+   ]
+  },
+  {
+   "texto": "Medida",
+   "confianza": 0.9994,
+   "caja": [
+    334,
+    136,
+    393,
+    161
+   ]
+  },
+  {
+   "texto": "Actores",
+   "confianza": 0.9737,
+   "caja": [
+    502,
+    137,
+    564,
+    159
+   ]
+  },
+  {
+   "texto": "Lugar",
+   "confianza": 0.9997,
+   "caja": [
+    676,
+    135,
+    726,
+    160
+   ]
+  },
+  {
+   "texto": "Demanda",
+   "confianza": 0.9997,
+   "caja": [
+    896,
+    133,
+    968,
+    155
+   ]
+  },
+  {
+   "texto": "Municipalidad",
+   "confianza": 0.9998,
+   "caja": [
+    442,
+    157,
+    560,
+    181
+   ]
+  },
+  {
+   "texto": "de",
+   "confianza": 1.0,
+   "caja": [
+    597,
+    158,
+    626,
+    179
+   ]
+  },
+  {
+   "texto": "se está respetando sus derechos",
+   "confianza": 0.9896,
+   "caja": [
+    776,
+    153,
+    1087,
+    179
+   ]
+  },
+  {
+   "texto": "Huaral",
+   "confianza": 0.9995,
+   "caja": [
+    441,
+    178,
+    505,
+    204
+   ]
+  },
+  {
+   "texto": "laborales",
+   "confianza": 0.9987,
+   "caja": [
+    778,
+    175,
+    858,
+    199
+   ]
+  },
+  {
+   "texto": "Paros (24",
+   "confianza": 0.9998,
+   "caja": [
+    321,
+    200,
+    407,
+    224
+   ]
+  },
+  {
+   "texto": "Exigen a la Municipalidad Distrital de",
+   "confianza": 0.9759,
+   "caja": [
+    778,
+    195,
+    1086,
+    220
+   ]
+  },
+  {
+   "texto": "Sindicato",
+   "confianza": 0.9998,
+   "caja": [
+    442,
+    207,
+    525,
+    234
+   ]
+  },
+  {
+   "texto": "de",
+   "confianza": 1.0,
+   "caja": [
+    598,
+    210,
+    626,
+    232
+   ]
+  },
+  {
+   "texto": "horas, 48",
+   "confianza": 0.9957,
+   "caja": [
+    322,
+    220,
+    406,
+    244
+   ]
+  },
+  {
+   "texto": "San",
+   "confianza": 0.9999,
+   "caja": [
+    679,
+    215,
+    725,
+    243
+   ]
+  },
+  {
+   "texto": "San Sebastián el cumplimiento de",
+   "confianza": 0.9867,
+   "caja": [
+    779,
+    215,
+    1087,
+    240
+   ]
+  },
+  {
+   "texto": "Trabajadores de la",
+   "confianza": 0.9919,
+   "caja": [
+    440,
+    226,
+    629,
+    255
+   ]
+  },
+  {
+   "texto": "205",
+   "confianza": 1.0,
+   "caja": [
+    115,
+    241,
+    156,
+    268
+   ]
+  },
+  {
+   "texto": "29/6/2026",
+   "confianza": 1.0,
+   "caja": [
+    188,
+    242,
+    277,
+    267
+   ]
+  },
+  {
+   "texto": "horas, 72",
+   "confianza": 0.9944,
+   "caja": [
+    322,
+    239,
+    408,
+    266
+   ]
+  },
+  {
+   "texto": "Sebastián,",
+   "confianza": 0.9491,
+   "caja": [
+    654,
+    235,
+    749,
+    263
+   ]
+  },
+  {
+   "texto": "compromisos económicos y sociales",
+   "confianza": 0.9994,
+   "caja": [
+    777,
+    235,
+    1087,
+    262
+   ]
+  },
+  {
+   "texto": "Municipalidad Distrital",
+   "confianza": 0.9882,
+   "caja": [
+    443,
+    249,
+    626,
+    273
+   ]
+  },
+  {
+   "texto": "horas,",
+   "confianza": 0.9957,
+   "caja": [
+    332,
+    260,
+    396,
+    287
+   ]
+  },
+  {
+   "texto": "Cusco",
+   "confianza": 0.9995,
+   "caja": [
+    671,
+    258,
+    733,
+    283
+   ]
+  },
+  {
+   "texto": "asumidos por la gestión edil tras las",
+   "confianza": 0.9888,
+   "caja": [
+    777,
+    255,
+    1088,
+    282
+   ]
+  },
+  {
+   "texto": "de San Sebastián",
+   "confianza": 0.9914,
+   "caja": [
+    441,
+    269,
+    592,
+    295
+   ]
+  },
+  {
+   "texto": "indefinido)",
+   "confianza": 0.9984,
+   "caja": [
+    320,
+    282,
+    411,
+    307
+   ]
+  },
+  {
+   "texto": "negociaciones colectivas anuales",
+   "confianza": 0.9952,
+   "caja": [
+    777,
+    276,
+    1050,
+    304
+   ]
+  },
+  {
+   "texto": "Exigen al Congreso de la República el",
+   "confianza": 0.9997,
+   "caja": [
+    778,
+    297,
+    1088,
+    324
+   ]
+  },
+  {
+   "texto": "archivo definitivo del Proyecto de Ley",
+   "confianza": 0.9933,
+   "caja": [
+    778,
+    319,
+    1088,
+    344
+   ]
+  },
+  {
+   "texto": "Plantones",
+   "confianza": 0.9995,
+   "caja": [
+    321,
+    333,
+    410,
+    358
+   ]
+  },
+  {
+   "texto": "Autoridades",
+   "confianza": 0.9999,
+   "caja": [
+    444,
+    333,
+    547,
+    356
+   ]
+  },
+  {
+   "texto": "Cercado de",
+   "confianza": 0.9843,
+   "caja": [
+    654,
+    341,
+    753,
+    365
+   ]
+  },
+  {
+   "texto": "N° 11658/2024-PE. Demandan que",
+   "confianza": 0.9675,
+   "caja": [
+    778,
+    340,
+    1088,
+    364
+   ]
+  },
+  {
+   "texto": "206",
+   "confianza": 1.0,
+   "caja": [
+    118,
+    356,
+    156,
+    380
+   ]
+  },
+  {
+   "texto": "30/6/2026",
+   "confianza": 1.0,
+   "caja": [
+    189,
+    355,
+    278,
+    380
+   ]
+  },
+  {
+   "texto": "(concentracion",
+   "confianza": 0.9879,
+   "caja": [
+    303,
+    352,
+    432,
+    380
+   ]
+  },
+  {
+   "texto": "regionales",
+   "confianza": 0.9999,
+   "caja": [
+    439,
+    352,
+    535,
+    379
+   ]
+  },
+  {
+   "texto": "Lima",
+   "confianza": 0.9997,
+   "caja": [
+    677,
+    361,
+    728,
+    387
+   ]
+  },
+  {
+   "texto": "cualquier controversia fronteriza se",
+   "confianza": 0.9879,
+   "caja": [
+    778,
+    359,
+    1088,
+    385
+   ]
+  },
+  {
+   "texto": "es o mítines)",
+   "confianza": 0.9534,
+   "caja": [
+    309,
+    374,
+    423,
+    400
+   ]
+  },
+  {
+   "texto": "moqueguanas",
+   "confianza": 0.9996,
+   "caja": [
+    440,
+    374,
+    565,
+    401
+   ]
+  },
+  {
+   "texto": "resuelva únicamente por canales",
+   "confianza": 0.9971,
+   "caja": [
+    778,
+    379,
+    1089,
+    406
+   ]
+  },
+  {
+   "texto": "técnicos legales vigentes.",
+   "confianza": 0.992,
+   "caja": [
+    781,
+    403,
+    991,
+    424
+   ]
+  },
+  {
+   "texto": "Exigen al Congreso de la República el",
+   "confianza": 0.9996,
+   "caja": [
+    779,
+    420,
+    1090,
+    447
+   ]
+  },
+  {
+   "texto": "archivo definitivo del Proyecto de Ley",
+   "confianza": 0.9993,
+   "caja": [
+    781,
+    444,
+    1089,
+    467
+   ]
+  },
+  {
+   "texto": "llo, Ilo",
+   "confianza": 0.8162,
+   "caja": [
+    674,
+    472,
+    734,
+    500
+   ]
+  },
+  {
+   "texto": "N° 11658/2024-PE. Demandan que",
+   "confianza": 0.9891,
+   "caja": [
+    780,
+    464,
+    1089,
+    487
+   ]
+  },
+  {
+   "texto": "207",
+   "confianza": 1.0,
+   "caja": [
+    118,
+    480,
+    156,
+    503
+   ]
+  },
+  {
+   "texto": "30/6/2026",
+   "confianza": 1.0,
+   "caja": [
+    190,
+    476,
+    278,
+    504
+   ]
+  },
+  {
+   "texto": "Marcha",
+   "confianza": 0.9999,
+   "caja": [
+    331,
+    475,
+    402,
+    503
+   ]
+  },
+  {
+   "texto": "Población de llo",
+   "confianza": 0.9914,
+   "caja": [
+    447,
+    478,
+    578,
+    498
+   ]
+  },
+  {
+   "texto": "cualquier controversia fronteriza se",
+   "confianza": 0.9965,
+   "caja": [
+    780,
+    483,
+    1089,
+    508
+   ]
+  },
+  {
+   "texto": "resuelva únicamente por canales",
+   "confianza": 0.989,
+   "caja": [
+    779,
+    503,
+    1089,
+    529
+   ]
+  },
+  {
+   "texto": "técnicos legales vigentes.",
+   "confianza": 0.997,
+   "caja": [
+    782,
+    528,
+    991,
+    549
+   ]
+  },
+  {
+   "texto": "Frente Nacional CAS",
+   "confianza": 0.9765,
+   "caja": [
+    444,
+    546,
+    628,
+    573
+   ]
+  },
+  {
+   "texto": "Exigen al Ministerio de Economía y",
+   "confianza": 0.9835,
+   "caja": [
+    780,
+    554,
+    1091,
+    582
+   ]
+  },
+  {
+   "texto": "con Derechos Unión",
+   "confianza": 0.9992,
+   "caja": [
+    443,
+    568,
+    630,
+    595
+   ]
+  },
+  {
+   "texto": "Cercado de",
+   "confianza": 0.9997,
+   "caja": [
+    655,
+    577,
+    755,
+    602
+   ]
+  },
+  {
+   "texto": "Finanzas la aplicación de la Ley 32563",
+   "confianza": 0.9956,
+   "caja": [
+    780,
+    576,
+    1089,
+    601
+   ]
+  },
+  {
+   "texto": "208",
+   "confianza": 1.0,
+   "caja": [
+    118,
+    592,
+    159,
+    619
+   ]
+  },
+  {
+   "texto": "30/6/2026",
+   "confianza": 1.0,
+   "caja": [
+    191,
+    592,
+    280,
+    617
+   ]
+  },
+  {
+   "texto": "Marcha",
+   "confianza": 0.9998,
+   "caja": [
+    333,
+    591,
+    402,
+    616
+   ]
+  },
+  {
+   "texto": "Nacional",
+   "confianza": 0.9999,
+   "caja": [
+    447,
+    592,
+    524,
+    613
+   ]
+  },
+  {
+   "texto": "de",
+   "confianza": 1.0,
+   "caja": [
+    599,
+    590,
+    630,
+    614
+   ]
+  },
+  {
+   "texto": "Lima",
+   "confianza": 0.9998,
+   "caja": [
+    678,
+    598,
+    732,
+    624
+   ]
+  },
+  {
+   "texto": "y pago de 100% de gratificaciones y",
+   "confianza": 0.9658,
+   "caja": [
+    777,
+    596,
+    1090,
+    624
+   ]
+  },
+  {
+   "texto": "Sindicatos del Sector",
+   "confianza": 0.9975,
+   "caja": [
+    446,
+    609,
+    631,
+    632
+   ]
+  },
+  {
+   "texto": "CTS.",
+   "confianza": 0.921,
+   "caja": [
+    781,
+    618,
+    832,
+    643
+   ]
+  },
+  {
+   "texto": "Estatal",
+   "confianza": 0.9996,
+   "caja": [
+    447,
+    632,
+    510,
+    653
+   ]
+  },
+  {
+   "texto": "Sindicato",
+   "confianza": 0.9998,
+   "caja": [
+    446,
+    651,
+    528,
+    676
+   ]
+  },
+  {
+   "texto": "de",
+   "confianza": 1.0,
+   "caja": [
+    600,
+    651,
+    632,
+    675
+   ]
+  },
+  {
+   "texto": "Exigen al Ministerio de Economía y",
+   "confianza": 0.9847,
+   "caja": [
+    781,
+    656,
+    1091,
+    684
+   ]
+  },
+  {
+   "texto": "Trabajadores CAS de",
+   "confianza": 0.9962,
+   "caja": [
+    446,
+    670,
+    631,
+    694
+   ]
+  },
+  {
+   "texto": "Cusco, Cusco",
+   "confianza": 0.9969,
+   "caja": [
+    645,
+    690,
+    764,
+    715
+   ]
+  },
+  {
+   "texto": "Finanzas la aplicación de la Ley 32563",
+   "confianza": 0.9852,
+   "caja": [
+    781,
+    677,
+    1091,
+    704
+   ]
+  },
+  {
+   "texto": "209",
+   "confianza": 1.0,
+   "caja": [
+    120,
+    696,
+    161,
+    720
+   ]
+  },
+  {
+   "texto": "30/6/2026",
+   "confianza": 1.0,
+   "caja": [
+    191,
+    694,
+    280,
+    721
+   ]
+  },
+  {
+   "texto": "Marcha",
+   "confianza": 0.9999,
+   "caja": [
+    335,
+    694,
+    403,
+    719
+   ]
+  },
+  {
+   "texto": "la",
+   "confianza": 0.9982,
+   "caja": [
+    446,
+    695,
+    470,
+    717
+   ]
+  },
+  {
+   "texto": "Dirección",
+   "confianza": 0.9998,
+   "caja": [
+    546,
+    692,
+    633,
+    716
+   ]
+  },
+  {
+   "texto": "Desconcentrada de",
+   "confianza": 0.9955,
+   "caja": [
+    445,
+    710,
+    634,
+    738
+   ]
+  },
+  {
+   "texto": "y pago de 100% de gratificaciones y",
+   "confianza": 0.9982,
+   "caja": [
+    779,
+    701,
+    1091,
+    726
+   ]
+  },
+  {
+   "texto": "TS.",
+   "confianza": 0.9303,
+   "caja": [
+    781,
+    721,
+    832,
+    747
+   ]
+  },
+  {
+   "texto": "Cultura Cusco",
+   "confianza": 0.979,
+   "caja": [
+    447,
+    735,
+    569,
+    759
+   ]
+  },
+  {
+   "texto": "Exigen a Conservial Amazonas y",
+   "confianza": 0.9879,
+   "caja": [
+    783,
+    753,
+    1092,
+    776
+   ]
+  },
+  {
+   "texto": "Comité",
+   "confianza": 0.9993,
+   "caja": [
+    447,
+    765,
+    513,
+    789
+   ]
+  },
+  {
+   "texto": "de",
+   "confianza": 1.0,
+   "caja": [
+    602,
+    767,
+    631,
+    787
+   ]
+  },
+  {
+   "texto": "Provías Nacional avance en la",
+   "confianza": 0.9895,
+   "caja": [
+    783,
+    770,
+    1094,
+    796
+   ]
+  },
+  {
+   "texto": "Fiscalización de la",
+   "confianza": 0.9955,
+   "caja": [
+    446,
+    783,
+    634,
+    810
+   ]
+  },
+  {
+   "texto": "construcción de la obra \"Servicios de",
+   "confianza": 0.9925,
+   "caja": [
+    783,
+    791,
+    1092,
+    818
+   ]
+  },
+  {
+   "texto": "Carretera",
+   "confianza": 0.9998,
+   "caja": [
+    447,
+    806,
+    532,
+    830
+   ]
+  },
+  {
+   "texto": "San Nicolás,",
+   "confianza": 0.9975,
+   "caja": [
+    651,
+    821,
+    763,
+    851
+   ]
+  },
+  {
+   "texto": "gestión y conservación por niveles de",
+   "confianza": 0.9946,
+   "caja": [
+    781,
+    808,
+    1094,
+    841
+   ]
+  },
+  {
+   "texto": "Plantones",
+   "confianza": 0.9997,
+   "caja": [
+    325,
+    825,
+    415,
+    852
+   ]
+  },
+  {
+   "texto": "Chachapoyas-",
+   "confianza": 0.9993,
+   "caja": [
+    446,
+    825,
+    570,
+    852
+   ]
+  },
+  {
+   "texto": "servicio del corredor vial de",
+   "confianza": 0.9921,
+   "caja": [
+    780,
+    829,
+    1096,
+    860
+   ]
+  },
+  {
+   "texto": "210",
+   "confianza": 0.9999,
+   "caja": [
+    121,
+    850,
+    161,
+    874
+   ]
+  },
+  {
+   "texto": "30/6/2026",
+   "confianza": 1.0,
+   "caja": [
+    193,
+    849,
+    282,
+    874
+   ]
+  },
+  {
+   "texto": "(concentracion",
+   "confianza": 0.9989,
+   "caja": [
+    308,
+    846,
+    434,
+    873
+   ]
+  },
+  {
+   "texto": "Rodriguez",
+   "confianza": 0.948,
+   "caja": [
+    448,
+    847,
+    540,
+    872
+   ]
+  },
+  {
+   "texto": "de",
+   "confianza": 1.0,
+   "caja": [
+    602,
+    846,
+    633,
+    870
+   ]
+  },
+  {
+   "texto": "Rodriguez de",
+   "confianza": 0.9997,
+   "caja": [
+    649,
+    845,
+    763,
+    870
+   ]
+  },
+  {
+   "texto": "Chachapoyas",
+   "confianza": 0.9998,
+   "caja": [
+    782,
+    854,
+    904,
+    880
+   ]
+  },
+  {
+   "texto": "-",
+   "confianza": 0.6366,
+   "caja": [
+    897,
+    856,
+    951,
+    877
+   ]
+  },
+  {
+   "texto": "Molinopampa",
+   "confianza": 0.9999,
+   "caja": [
+    942,
+    853,
+    1065,
+    879
+   ]
+  },
+  {
+   "texto": "Mendoza y Rondas",
+   "confianza": 0.9651,
+   "caja": [
+    445,
+    864,
+    633,
+    894
+   ]
+  },
+  {
+   "texto": "Mendoza",
+   "confianza": 0.9989,
+   "caja": [
+    664,
+    864,
+    749,
+    891
+   ]
+  },
+  {
+   "texto": ".",
+   "confianza": 0.5581,
+   "caja": [
+    1062,
+    857,
+    1090,
+    873
+   ]
+  },
+  {
+   "texto": "es o mítines)",
+   "confianza": 0.9889,
+   "caja": [
+    313,
+    867,
+    427,
+    895
+   ]
+  },
+  {
+   "texto": "Mariscal Benavides - Rodriguez de",
+   "confianza": 0.9938,
+   "caja": [
+    784,
+    873,
+    1093,
+    899
+   ]
+  },
+  {
+   "texto": "Campesinas",
+   "confianza": 0.9998,
+   "caja": [
+    449,
+    889,
+    556,
+    912
+   ]
+  },
+  {
+   "texto": "de",
+   "confianza": 1.0,
+   "caja": [
+    601,
+    888,
+    633,
+    912
+   ]
+  },
+  {
+   "texto": "Mendoza - Abra Laja - Soritor y pago",
+   "confianza": 0.9698,
+   "caja": [
+    784,
+    896,
+    1093,
+    918
+   ]
+  },
+  {
+   "texto": "Rodriguez",
+   "confianza": 0.9709,
+   "caja": [
+    446,
+    907,
+    540,
+    935
+   ]
+  },
+  {
+   "texto": "de",
+   "confianza": 1.0,
+   "caja": [
+    602,
+    909,
+    634,
+    933
+   ]
+  },
+  {
+   "texto": "de deudas",
+   "confianza": 0.9953,
+   "caja": [
+    782,
+    915,
+    909,
+    942
+   ]
+  },
+  {
+   "texto": "pendientes",
+   "confianza": 0.9999,
+   "caja": [
+    931,
+    916,
+    1030,
+    940
+   ]
+  },
+  {
+   "texto": "con",
+   "confianza": 0.9994,
+   "caja": [
+    1049,
+    914,
+    1095,
+    940
+   ]
+  },
+  {
+   "texto": "Mendoza",
+   "confianza": 0.999,
+   "caja": [
+    446,
+    927,
+    532,
+    956
+   ]
+  },
+  {
+   "texto": "proveedores",
+   "confianza": 0.9999,
+   "caja": [
+    782,
+    934,
+    892,
+    961
+   ]
+  },
+  {
+   "texto": "Sindicato",
+   "confianza": 0.9998,
+   "caja": [
+    449,
+    959,
+    531,
+    984
+   ]
+  },
+  {
+   "texto": "de",
+   "confianza": 1.0,
+   "caja": [
+    603,
+    959,
+    635,
+    983
+   ]
+  },
+  {
+   "texto": "Exigen al Ministerio de Economía y",
+   "confianza": 0.9977,
+   "caja": [
+    785,
+    956,
+    1093,
+    982
+   ]
+  },
+  {
+   "texto": "Plantones",
+   "confianza": 0.9994,
+   "caja": [
+    326,
+    970,
+    415,
+    995
+   ]
+  },
+  {
+   "texto": "Trabajadores CAS del",
+   "confianza": 0.998,
+   "caja": [
+    449,
+    979,
+    634,
+    1006
+   ]
+  },
+  {
+   "texto": "San Borja",
+   "confianza": 0.9993,
+   "caja": [
+    663,
+    986,
+    753,
+    1017
+   ]
+  },
+  {
+   "texto": "Finanzas la aplicación de la Ley 32563",
+   "confianza": 0.9979,
+   "caja": [
+    784,
+    976,
+    1092,
+    1002
+   ]
+  },
+  {
+   "texto": "211",
+   "confianza": 0.9998,
+   "caja": [
+    123,
+    993,
+    162,
+    1019
+   ]
+  },
+  {
+   "texto": "30/6/2026",
+   "confianza": 1.0,
+   "caja": [
+    195,
+    993,
+    283,
+    1017
+   ]
+  },
+  {
+   "texto": "(concentracion",
+   "confianza": 0.9997,
+   "caja": [
+    308,
+    991,
+    434,
+    1017
+   ]
+  },
+  {
+   "texto": "Ministerio",
+   "confianza": 0.9978,
+   "caja": [
+    447,
+    999,
+    535,
+    1026
+   ]
+  },
+  {
+   "texto": "de",
+   "confianza": 1.0,
+   "caja": [
+    603,
+    1000,
+    635,
+    1025
+   ]
+  },
+  {
+   "texto": "y pago de 100% de gratificaciones y",
+   "confianza": 0.988,
+   "caja": [
+    781,
+    996,
+    1096,
+    1025
+   ]
+  },
+  {
+   "texto": "es o mítines)",
+   "confianza": 0.9894,
+   "caja": [
+    314,
+    1011,
+    428,
+    1038
+   ]
+  },
+  {
+   "texto": "Educación",
+   "confianza": 0.9993,
+   "caja": [
+    448,
+    1019,
+    541,
+    1046
+   ]
+  },
+  {
+   "texto": "CTS.",
+   "confianza": 0.9931,
+   "caja": [
+    785,
+    1020,
+    836,
+    1043
+   ]
+  },
+  {
+   "texto": "9.2 HECHOS DE VIOLENCIA CONTRA LA VIDA Y LA INTEGRIDAD PERSONAL",
+   "confianza": 0.9905,
+   "caja": [
+    119,
+    1114,
+    915,
+    1147
+   ]
+  },
+  {
+   "texto": "Durante el mes no se registraron personas heridas y personas fallecidas.",
+   "confianza": 0.996,
+   "caja": [
+    162,
+    1166,
+    837,
+    1197
+   ]
+  },
+  {
+   "texto": "Cuadro N° 21:",
+   "confianza": 0.9949,
+   "caja": [
+    534,
+    1242,
+    665,
+    1269
+   ]
+  },
+  {
+   "texto": "PERÚ: MUERTOS Y/O HERIDOS EN CONFLICTOS SOCIALES, JUNIO 2026",
+   "confianza": 0.9862,
+   "caja": [
+    280,
+    1267,
+    917,
+    1297
+   ]
+  },
+  {
+   "texto": "(Número de muertos y heridos)",
+   "confianza": 0.9838,
+   "caja": [
+    455,
+    1295,
+    742,
+    1322
+   ]
+  },
+  {
+   "texto": "Muertos",
+   "confianza": 0.9996,
+   "caja": [
+    627,
+    1327,
+    713,
+    1356
+   ]
+  },
+  {
+   "texto": "Heridos",
+   "confianza": 0.9998,
+   "caja": [
+    925,
+    1325,
+    1005,
+    1352
+   ]
+  },
+  {
+   "texto": "Lugar - Caso",
+   "confianza": 0.9491,
+   "caja": [
+    245,
+    1358,
+    365,
+    1386
+   ]
+  },
+  {
+   "texto": "PNP/",
+   "confianza": 0.9995,
+   "caja": [
+    742,
+    1359,
+    797,
+    1389
+   ]
+  },
+  {
+   "texto": "PNP/",
+   "confianza": 0.9995,
+   "caja": [
+    1033,
+    1357,
+    1087,
+    1384
+   ]
+  },
+  {
+   "texto": "Total",
+   "confianza": 0.9999,
+   "caja": [
+    544,
+    1376,
+    601,
+    1402
+   ]
+  },
+  {
+   "texto": "Civiles",
+   "confianza": 0.9998,
+   "caja": [
+    639,
+    1374,
+    705,
+    1402
+   ]
+  },
+  {
+   "texto": "Total",
+   "confianza": 0.9999,
+   "caja": [
+    837,
+    1373,
+    893,
+    1399
+   ]
+  },
+  {
+   "texto": "Civiles",
+   "confianza": 0.9998,
+   "caja": [
+    928,
+    1373,
+    992,
+    1398
+   ]
+  },
+  {
+   "texto": "FFAA",
+   "confianza": 0.9994,
+   "caja": [
+    742,
+    1387,
+    798,
+    1413
+   ]
+  },
+  {
+   "texto": "FFAA",
+   "confianza": 0.9996,
+   "caja": [
+    1033,
+    1384,
+    1087,
+    1411
+   ]
+  },
+  {
+   "texto": "TOTAL",
+   "confianza": 0.9999,
+   "caja": [
+    90,
+    1419,
+    161,
+    1447
+   ]
+  },
+  {
+   "texto": "-",
+   "confianza": 0.8116,
+   "caja": [
+    567,
+    1426,
+    576,
+    1436
+   ]
+  },
+  {
+   "texto": "-",
+   "confianza": 0.9141,
+   "caja": [
+    767,
+    1428,
+    773,
+    1433
+   ]
+  },
+  {
+   "texto": "-",
+   "confianza": 0.9142,
+   "caja": [
+    1054,
+    1421,
+    1068,
+    1435
+   ]
+  },
+  {
+   "texto": "Fuente: Defensoría del Pueblo-ACSGO.",
+   "confianza": 0.9794,
+   "caja": [
+    91,
+    1444,
+    355,
+    1470
+   ]
+  },
+  {
+   "texto": "ADJUNTÍA PARA LA PREVENCIÓN DE CONFLICTOS SOCIALeS Y LA GOBERNABILIDAD - DEFENSORÍA DEL PUEBLO 115",
+   "confianza": 0.8031,
+   "caja": [
+    144,
+    1573,
+    1104,
+    1607
+   ]
+  }
+ ]
+}
