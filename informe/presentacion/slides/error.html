@@ -1,0 +1,25 @@
+<section id="error" data-transition="fade">
+<p class="ceja">AL VERIFICAR</p>
+<h2>Un cuadro que no suma su propio total</h2>
+<div class="dos-columnas">
+<table class="mini">
+<tr class="enc"><th style="width:60%">Actividad · agosto 2025</th><th style="width:18%; text-align:right">Casos</th><th style="width:22%; text-align:right">%</th></tr>
+<tr><td>Minería</td><td style="text-align:right">59</td><td style="text-align:right">62,2 %</td></tr>
+<tr><td>Hidrocarburos</td><td style="text-align:right">30</td><td style="text-align:right">30,0 %</td></tr>
+<tr><td>Residuos y saneamiento</td><td style="text-align:right">6</td><td style="text-align:right">6,1 %</td></tr>
+<tr><td>Otros</td><td style="text-align:right">3</td><td style="text-align:right">3,1 %</td></tr>
+<tr><td>Energía</td><td style="text-align:right">1</td><td style="text-align:right">1,0 %</td></tr>
+<tr><td>Forestales</td><td style="text-align:right">1</td><td style="text-align:right">1,0 %</td></tr>
+<tr><td>Agroindustrial</td><td style="text-align:right">0</td><td style="text-align:right">0,0 %</td></tr>
+<tr class="suma"><td>Suma de las filas</td><td style="text-align:right">100</td><td style="text-align:right">103,4 %</td></tr>
+<tr class="suma"><td>TOTAL del cuadro</td><td style="text-align:right">98</td><td style="text-align:right">100,0 %</td></tr>
+</table>
+<div class="pasos">
+<div class="paso"><h3>1. El script sumó las filas</h3><p>En cada mes y cuadro, sumó las filas y comparó con la fila TOTAL: aquí dieron 100 contra 98.</p></div>
+<div class="paso"><h3>2. Recalculó los porcentajes</h3><p>Suman 103,4 %, y 59 de 98 es 60,2 %, no 62,2 %.</p></div>
+<div class="paso"><h3>3. Lo comparé con el PDF</h3><p>La imagen de la página dice lo mismo: el OCR leyó bien, el error es del reporte.</p></div>
+</div>
+</div>
+<p class="pie">Fuente: Defensoría del Pueblo, reporte N.° 258, cuadro N.° 17 (pág. 4). No se corrigió: ningún cambio de un solo valor lo arregla.</p>
+<aside>Este error lo encontró la revisión automática (scripts/revisar_cuadros.py), que compara cada columna con la fila TOTAL. Al recortar la imagen del PDF se confirmó que los números son esos, así que no es un error del OCR. Se dejó marcado en el informe y hace falta la versión publicada en la web de la Defensoría para corregirlo.</aside>
+</section>

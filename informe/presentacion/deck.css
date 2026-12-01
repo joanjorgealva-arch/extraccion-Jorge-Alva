@@ -1,0 +1,204 @@
+:root {
+  --oscuro: #16243A;
+  --claro: #F6F3EE;
+  --claro-2: #ECE6DC;
+  --texto: #1E2A3A;
+  --texto-suave: #4A5568;
+  --acento: #A85A1C;
+  --acento-claro: #E8A25C;
+  --azul-suave: #C9D4E3;
+}
+
+body {
+  font-family: 'Public Sans', Arial, sans-serif;
+  color: var(--texto);
+}
+
+section {
+  padding: 128px 128px 160px;
+  background: var(--claro);
+  color: var(--texto);
+  counter-increment: page;
+  display: flex;
+  flex-direction: column;
+}
+
+.oscura {
+  background: var(--oscuro);
+  color: var(--claro);
+}
+
+h1, h2 {
+  font-family: 'Libre Baskerville', Georgia, serif;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+h1 { font-size: 72px; }
+h2 { font-size: 56px; color: var(--oscuro); }
+
+.ceja {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: var(--acento);
+  margin-bottom: 24px;
+}
+
+.oscura .ceja { color: var(--acento-claro); }
+
+.bajada {
+  font-size: 32px;
+  line-height: 1.4;
+  color: var(--texto-suave);
+}
+
+.oscura .bajada { color: var(--azul-suave); }
+
+.pie {
+  position: absolute;
+  left: 128px;
+  bottom: 64px;
+  width: 1664px;
+  font-size: 24px;
+  color: var(--texto-suave);
+}
+
+.oscura .pie { color: var(--azul-suave); }
+
+/* Portada / pregunta */
+.pregunta h1 {
+  margin-top: 40px;
+  width: 1500px;
+}
+
+.pregunta .bajada {
+  margin-top: 56px;
+  width: 1400px;
+}
+
+.raya {
+  width: 160px;
+  height: 8px;
+  background: var(--acento-claro);
+  margin-top: 64px;
+}
+
+/* Tabla */
+.cuadro {
+  margin-top: 40px;
+  width: 1664px;
+  font-size: 26px;
+  color: var(--texto);
+  font-variant-numeric: tabular-nums;
+}
+
+.cuadro .enc {
+  background: var(--oscuro);
+  color: var(--claro);
+}
+
+.cuadro .marcada {
+  background: #F3DDC6;
+}
+
+/* Hallazgo */
+.cifras {
+  margin-top: 64px;
+  display: flex;
+  gap: 48px;
+}
+
+.cifra {
+  flex: 1;
+  background: var(--claro-2);
+  border-top: 8px solid var(--acento);
+  padding: 40px 48px;
+  animation: subir 600ms ease-out both;
+}
+
+.cifra.dos { animation-delay: 200ms; }
+
+.cifra .etiqueta {
+  font-size: 28px;
+  font-weight: 600;
+  color: var(--texto-suave);
+}
+
+.cifra .numero {
+  font-family: 'Libre Baskerville', Georgia, serif;
+  font-size: 120px;
+  font-weight: 700;
+  color: var(--oscuro);
+  line-height: 1.2;
+  margin-top: 16px;
+}
+
+.cifra .detalle {
+  font-size: 28px;
+  color: var(--texto-suave);
+  margin-top: 8px;
+}
+
+.conclusion {
+  margin-top: 56px;
+  font-size: 32px;
+  line-height: 1.4;
+  color: var(--texto);
+  width: 1500px;
+}
+
+@keyframes subir {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Error */
+.dos-columnas {
+  margin-top: 40px;
+  display: flex;
+  gap: 64px;
+}
+
+.mini {
+  width: 760px;
+  font-size: 26px;
+  color: var(--texto);
+  font-variant-numeric: tabular-nums;
+}
+
+.mini .enc {
+  background: var(--oscuro);
+  color: var(--claro);
+}
+
+.mini .suma {
+  background: #F3DDC6;
+}
+
+.pasos {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.paso {
+  background: var(--claro-2);
+  padding: 28px 32px;
+  border-left: 8px solid var(--acento);
+}
+
+.paso h3 {
+  font-family: 'Public Sans', Arial, sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--oscuro);
+}
+
+.paso p {
+  font-size: 26px;
+  line-height: 1.35;
+  color: var(--texto-suave);
+  margin-top: 8px;
+}
